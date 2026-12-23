@@ -4,7 +4,7 @@ import 'package:dio/dio.dart';
 
 class RepoHospitalList { // 어디 가야하는지 지정해줄거다 API
   // End Point 지정해줬다
-  final String _baseUrl = 'https://api.odcloud.kr/api/apnmOrg/v1/list?page={page}&perPage={perPage}&serviceKey=ffzbt251LaJ%2F7rHLJrCbVET2d8hg7FDVqSHWJ1HtP9TwtJF%2Fyr20ixpa73bbbQwgZYp8br1jyNhYF9aUc6rEGQ%3D%3D';
+  final String _baseUrl = 'https://api.odcloud.kr/api/apnmOrg/v1/list?page={page}&perPage={perPage}&serviceKey=$apiCovidKey';
 
   // 미래에 이거 들어올거야  비동기 방식으로 해야 한다. 서버터진다
   Future<HospitalList> getList({int page = 1, int perPage = 10, String searchArea = '전체'}) async { // 값을 주지 않으면 1, 10으로 먹는다

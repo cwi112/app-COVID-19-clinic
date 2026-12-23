@@ -13,3 +13,11 @@
 ## 사용 기술
 
 Flutter, Dio, flutter_form_builder, 공공데이터포털 API
+
+## 실행
+
+```bash
+cp .env.example .env    # 공공데이터포털 인증키를 채웁니다
+flutter pub get
+flutter run --dart-define-from-file=.env
+```
